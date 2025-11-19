@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Jersey+20&display=swap');
+:root{
+    --primary-color: #47663b;
+    --font-color: #f8f8f8;
+    --selection: #EED3B1;
+    --selection-on-white: #6c5437;
+    --placeholder: #E8ECD7;
+}
+*{
+    color: var(--font-color);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Funnel Display', sans-serif;
+}
+body{
+    background-color: #081902;
+    min-height: 100vh;
+}
+a{
+    text-decoration: none;
+}
+.greeting{
+    padding-top: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.greeting span{
+    margin: 1rem;
+    font-weight: 700;
+    font-size: 3.5rem;
+}
+.tools-container{
+    position: absolute;
+    right: 0;
+    top: 0;
+    margin: 1rem;
+    display: flex;
+}
+.tools-container img{
+    margin: 0 0.2rem;
+}
+.hrs::after, .min::after{
+    content: ' : ';
+}
+::placeholder{
+    color: var(--placeholder);
+}
+::selection{
+    background-color: var(--selection-on-white);
+}
+
+.searchcontainer{
+    margin: 1rem;
+    border: 1px solid var(--selection); 
+    width: max-content;
+    border-radius: 2rem;
+}
+.searchbar{
+    display: flex;
+    align-items: center;
+}
+
+.searchbar .googleicon{
+    padding: 1rem 0.5rem 1rem 1rem;
+    border-radius: 50%;
+}
+.searchbar input, button{
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+.searchbar input{
+    width: clamp(8rem, 22vw, 21rem);
+}
+.searchbar button {
+    padding: 1rem;
+}
+#secondSection{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 1rem;
+}
+.bookmarks li{
+    font-size: 1.2rem;
+    margin: 1rem;
+    float: left;
+    list-style: none;
+    padding: 1rem;
+}
+.bookmarks li:hover{
+    background-color: var(--selection-on-white);
+    border-radius: 24px;
+    transition: all 0.2s ease-in 0s;
+}
+.verticalbar{
+    height: 300px;
+    width: 10px;
+    border-radius: 10px;
+    background-color: var(--selection);
+}
+.data{
+    font-weight: 500;
+    font-size: 3rem;
+    font-family: 'Funnel Display', sans-serif;
+}

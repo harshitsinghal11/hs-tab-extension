@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="shortcut icon" href="tab128.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>HS Tab</title>
+</head>
+
+<body>
+    <div class="greeting">
+        
+        <div class="tools-container">
+            <div class="copilot">
+                <a href="https://copilot.microsoft.com/chats/sanEuEoc2eKDxR1MdTJqM" target="_blank"><img width="28"
+                        height="28" src="https://img.icons8.com/fluency/100/microsoft-copilot.png"
+                        alt="microsoft-copilot" /></a>
+            </div>
+            <div class="openAI">
+                <a href="https://chatgpt.com/" target="_blank"><img width="28" height="28"
+                        src="https://img.icons8.com/nolan/100/chatgpt.png" alt="chatgpt" /></a>
+            </div>
+        </div>
+        <div class="searchcontainer">
+            <form action="https://www.google.com/search" method="get" class="searchbar">
+                <i class="fa-brands fa-google googleicon" style="color: #f8f8f8;"></i>
+                <input type="text" placeholder="Search Anything..." name="q">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass searchicon"></i></button>
+            </form>
+        </div>
+    </div>
+    <div id="secondSection">
+        <div class="links">
+            <div class="bookmarks">
+                <ul class="google">
+                    <a href="">
+                        <li>Gmail</li>
+                    </a>
+                    <a href="">
+                        <li>Youtube</li>
+                    </a>
+                    <a href="">
+                        <li>Drive</li>
+                    </a>
+                    <a href="">
+                        <li>Docs</li>
+                    </a>
+                    <a href="">
+                        <li>Photos</li>
+                    </a>
+                </ul>
+            </div>
+        </div>
+        <span class="verticalbar">
+
+        </span>
+        <div class="data">
+            <span>Hello, Harshit</span>
+            <hr>
+            <div id="clock-container">
+                <span class="hrs"></span>
+                <span class="min"></span>
+                <span class="sec"></span>
+            </div>
+            <div id="daydate-container">
+                <span class="day"></span>
+            </div>
+            <div>
+                <span class="date"></span>
+                <span class="month"></span>
+                <span class="year"></span>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>

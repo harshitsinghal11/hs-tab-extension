@@ -1,0 +1,13 @@
+{
+    "name": "HS Tab",
+    "version": "1.0.0",
+    "description": "A Simple New Tab Browser Extention For my Personal Use. Made by Harshit Singhal Using Just HTML, CSS and some Javascript",
+    "manifest_version": 2,
+    "icons": {
+        "128": "tab128.png"
+    },
+    "author": "Harshit Singhal",
+    "chrome_url_overrides" : {
+        "newtab": "index.html"
+      }
+}
